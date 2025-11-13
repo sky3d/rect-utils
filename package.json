@@ -1,0 +1,46 @@
+{
+  "name": "rect-utils",
+  "version": "1.0.0",
+  "description": "Utility functions for rectangle and point manipulation",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "lint": "eslint src/**/*.ts",
+    "lint:fix": "eslint src/**/*.ts --fix",
+    "test": "bash scripts/test.sh",
+    "test:single": "npx tsx --test",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "rectangle",
+    "rect",
+    "geometry",
+    "utils",
+    "point",
+    "bounds"
+  ],
+  "author": "sky3d <https://github.com/sky3d>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sky3d/rect-utils.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sky3d/rect-utils/issues"
+  },
+  "homepage": "https://github.com/sky3d/rect-utils#readme",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "eslint": "^8.0.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.9.0"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ]
+}
