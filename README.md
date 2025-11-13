@@ -1,5 +1,10 @@
 # rect-utils
 
+[![CI](https://github.com/sky3d/rect-utils/actions/workflows/ci.yml/badge.svg)](https://github.com/sky3d/rect-utils/actions/workflows/ci.yml)
+[![Publish to NPM](https://github.com/sky3d/rect-utils/actions/workflows/publish.yml/badge.svg)](https://github.com/sky3d/rect-utils/actions/workflows/publish.yml)
+[![npm version](https://badge.fury.io/js/rect-utils.svg)](https://www.npmjs.com/package/rect-utils)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 TypeScript utility library for rectangle and point manipulation.
 
 ## Installation
